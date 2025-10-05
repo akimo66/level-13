@@ -1,0 +1,4 @@
+Draggable使用するときはindexで位置を指定
+...provided.draggableProps.styleで移動する時のモーションをつけることができる→ドラッグした時に手のマークが出る
+css→枠をshadowにすると色を与えなくても立体感があるフォントになる
+padding→背景にpaddingを入れる背景の中の要素の余白(背景)が広がるため、背景が広がっているようになる中の要素。廃毛の外側を広げたいならmargin
